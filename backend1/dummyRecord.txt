@@ -1,0 +1,27 @@
+  {
+    _id: ObjectId('694967e18cdff47588cc8988'),
+    email: 'admin11@gmail.com',
+    password: '$2b$10$vGYSBGFtHHwyJmtciUAKxekN7e0G8KxmTVKy4jJQBoKROs5VKdRHO',
+    role: 'Admin'
+  },
+  {
+    _id: ObjectId('694976479beff626c7b2621c'),
+    name: 'Pravin',
+    email: 'pravin@gmail.com',
+    password: '$2b$10$AwEYXeZYd8RopVOAnFkhLemwXuigI86ZXlIud1FvYChw7P5O0zbQC',
+    role: 'Patient',
+    createdAt: ISODate('2025-12-22T16:48:07.090Z'),
+    updatedAt: ISODate('2025-12-22T16:48:07.090Z'),
+    __v: 0
+  },
+  {
+    _id: ObjectId('694a0f3956593fed6536f050'),
+    name: 'Vijay Kumar',
+    email: 'kumar@gmail.com',
+    password: '$2b$10$wdhILeTN/PYYHkvAcfRv9uH1uNSZ64Q0i1dDIZRLMCSeXK/GLX9Oa',
+    role: 'Doctor',
+    createdAt: ISODate('2025-12-23T03:40:41.476Z'),
+    updatedAt: ISODate('2025-12-23T03:40:41.476Z'),
+    __v: 0
+  }
+]
